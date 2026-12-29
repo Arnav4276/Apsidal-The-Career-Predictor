@@ -1,128 +1,166 @@
-# 🚀 CareerPath AI: The Intelligent Career Predictor
-
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
-  <img src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="frontend/assets/aistudio/apsidal-logo_3c380161.png" alt="Apsidal Logo" width="88" height="88" />
+  <h1>Apsidal</h1>
+  <p><strong>From launch velocity to peak orbit.</strong></p>
+  <p>Dual-axis career intelligence that separates <em>where you will genuinely thrive</em> from <em>where the modern market is most likely to hire you</em>.</p>
+
+  <p>
+    <img src="https://img.shields.io/badge/Node.js-22%2B-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js 22+">
+    <img src="https://img.shields.io/badge/Express-5-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express 5">
+    <img src="https://img.shields.io/badge/JavaScript-ES_Modules-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript ES Modules">
+    <img src="https://img.shields.io/badge/Gemini_AI-Integrated-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini AI">
+    <img src="https://img.shields.io/badge/Quasar_AI-Live_Q%26A-38BDF8?style=for-the-badge" alt="Quasar AI">
+    <img src="https://img.shields.io/badge/Vercel-Ready-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel Ready">
+  </p>
 </div>
 
 ---
 
-## 🌟 Overview
+## Why Apsidal?
 
-**CareerPath AI** is an advanced, machine-learning-powered web application designed to help individuals discover their optimal career trajectories. By analyzing a user's technical skill set, the platform leverages Natural Language Processing (NLP) techniques to match their profile against industry standards, predicting the top job roles that align with their expertise.
+Most career tools blur curiosity into hireability, inflating match percentages without accounting for competition density, missing core skills, or day-to-day burnout risk.
 
-Stop guessing your next career move. Let algorithms find your perfect fit.
+In orbital mechanics, the **apsidal line** links a trajectory's fastest launch point (**Periapsis**) to its farthest sustainable peak (**Apoapsis**):
 
-## ✨ Features
-
-- **Interactive Skill Selection**: A dynamic, searchable UI featuring over 100+ technical skills across various domains (Data Science, Web Development, Cloud, Security, etc.).
-- **Smart AI Engine**: Uses **TF-IDF (Term Frequency-Inverse Document Frequency)** and **Cosine Similarity** to mathematically compute the best career matches based on real-world job requirements.
-- **Real-Time Predictions**: Communicates seamlessly via a RESTful API to provide instant, percentage-based career match results.
-- **Visual Insights**: Displays top job recommendations with animated progress bars indicating the exact match percentage, along with a breakdown of matched and missing skills.
-- **Responsive & Modern UI**: Built with a sleek, premium design system featuring glassmorphism elements, micro-animations, and dynamic visual feedback.
+- **Axis 1 — Comfort & Satisfaction Fit:** Evaluates work rhythm, coding intensity, autonomy, and domain curiosity to predict long-term sustainability.
+- **Axis 2 — Realistic Hiring Probability:** Scores your verified skill stack, proficiency depth (`Beginner` / `Intermediate` / `Advanced`), and **Proof of Work** against **133 indexed roles** using L2-normalized **TF-IDF Cosine Similarity** (plus optional Gemini structured synthesis), factoring in market competition and entry barriers.
 
 ---
 
-## 🛠️ Tech Stack
+## Core Capabilities
 
-### Frontend (Client-Side)
-
-- **HTML5 & CSS3**: For structural layout and modern, responsive styling.
-- **Vanilla JavaScript**: Handles state management (selected skills), DOM manipulation, dynamic rendering, and asynchronous API communication.
-
-### Backend (Server-Side)
-
-- **Python**: Core programming language.
-- **Flask**: Lightweight web framework to build the REST API.
-- **Pandas**: For robust data manipulation and ingestion of the skills dataset.
-- **Scikit-Learn**: For extracting TF-IDF features and calculating Cosine Similarity matrices.
-- **Flask-CORS**: To securely handle Cross-Origin Resource Sharing between the frontend UI and backend server.
+| Capability | What It Does |
+| :--- | :--- |
+| **Live Telemetry Preview** | Interactive hero widget with 3 sample personas and a live global **`INR (₹)` / `USD ($)`** currency toggle across all salary bands. |
+| **Interactive Orbital Concept & Pipeline** | Clickable `Periapsis → Apsidal Axis → Apoapsis` orbital schematic and a 4-stage transparent telemetry breakdown. |
+| **Career Atlas (22 Roles / 10 Domains)** | Searchable, filterable explorer (`High Demand`, `Entry-Friendly`, `Remote-Friendly`, `Low Coding`) with honest day-to-day breakdowns, compensation progression, and role pinning. |
+| **5-Step Predictor Wizard** | Auto-saved `localStorage` assessment covering Foundation, Categorized Skills + Proof of Work, Bipolar Work-Style Sliders, Market Constraints, Dealbreakers, plus 3 instant Sample Profiles. |
+| **Apsidal Report Dashboard** | `#1 Recommended Orbit`, independent Highest Comfort vs. Highest Hiring Probability callouts, clickable Dual-Axis Quadrant scatter plot, Top 5 role inspector, phase-by-phase learning roadmap, Compare view, Print/PDF & JSON export. |
+| **What-If Orbit Simulator** | Toggle missing skills, portfolio proof, weekly study hours, and relocation settings to see real-time recalculation of Hiring Probability and Time-to-Ready. |
+| **Saved Orbits Snapshots** | Save, reopen, re-run, and manage career trajectory snapshots locally with a live navbar badge counter. |
+| **Dual AI Help (Apsidal Advisor & Quasar AI)** | Context-aware Gemini career Q&A plus a compact floating **Quasar AI** quick-Q&A popup streaming live from `https://quasar-theaichatbot.vercel.app/` with **Reset** and **Live Quasar ↗** full-mode escalation. |
 
 ---
 
-## ⚙️ Architecture & Workflow
-
-1. **User Input**: The user selects their current skills using the frontend interface.
-2. **API Request**: A JSON payload containing the selected skills is sent via a `POST` request to the Flask backend (`/predict`).
-3. **Data Ingestion**: The backend loads the `raw_skills.csv` dataset, appending the user's skills as a new entry.
-4. **Vectorization**: The `TfidfVectorizer` converts the text data (skills) into numerical vectors.
-5. **Similarity Calculation**: `cosine_similarity` compares the user's vector against all existing job profile vectors.
-6. **Response Generation**: The top 3 matching roles are filtered, sorted, and returned to the frontend.
-7. **UI Rendering**: The frontend dynamically renders the results, showcasing job titles, match percentages, and specific matched skills.
-
----
-
-## 🚀 Getting Started
-
-Follow these steps to set up the project locally on your machine.
-
-### Prerequisites
-
-Ensure you have [Python](https://www.python.org/downloads/) installed on your system.
-
-### Installation
-
-1. **Clone the Repository**
-
-   ```bash
-   git clone https://github.com/your-username/Decode-Labs-Career-Predictor.git
-   cd Decode-Labs-Career-Predictor
-   ```
-
-2. **Set up the Backend**
-
-   Navigate to the project root and install the required Python dependencies:
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **Run the Flask API**
-
-   Navigate to the backend directory and start the server:
-
-   ```bash
-   cd backend
-   python app.py
-   ```
-
-   *The server will start running at `http://127.0.0.1:5000`.*
-
-4. **Launch the Frontend**
-   Open the `frontend/index.html` file directly in your preferred web browser.
-   *(Alternatively, you can serve it using Live Server in VS Code or a simple HTTP server).*
-
----
-
-## 📁 Directory Structure
+## Architecture & Scoring Engine
 
 ```text
-Decode-Labs-Career-Predictor/
-├── backend/
-│   └── app.py              # Flask server and ML prediction logic
+Browser (Vanilla ES Modules + CSS Telemetry UI)
+  ├── /frontend/components/*     Modular UI (Hero, WhyApsidal, CareerAtlas, Wizard, Report, WhatIf, Drawers)
+  ├── /frontend/services/*       API clients, SSE Quasar stream parser, localStorage repository
+  └── /frontend/utils/*          Deterministic orbital math, filters, wizard validation, report/What-If models
+          │
+          ▼  REST + SSE (Express 5 / Vercel Serverless)
+Node.js Backend (/server.js & /api/index.js)
+  ├── /lib/predictor.js          L2-normalized TF-IDF vectorizer + Cosine Similarity over 133 roles
+  ├── /lib/predictionService.js  Provider abstraction:
+  │     ├── GeminiPredictionProvider  (Structured JSON + XML-sandboxed untrusted inputs)
+  │     └── LocalHeuristicProvider    (Deterministic offline dual-axis scoring fallback)
+  └── /dataset/raw_skills.csv    133-role technical skill matrix
+```
+
+### API Endpoints
+
+| Method | Route | Purpose |
+| :--- | :--- | :--- |
+| `GET` | `/api/skills` | Extracts sorted technical skills and total indexed roles (`133`) from `dataset/raw_skills.csv`. |
+| `GET` | `/api/advisor/status` | Reports whether server-side `GEMINI_API_KEY` is configured for AI scoring/advisor routes. |
+| `POST` | `/predict` | Computes ranked career orbits (`Comfort Fit`, `Hiring Probability`, skill deltas, friction notes, and optional pinned role benchmark). |
+| `POST` | `/api/advisor` | Context-grounded career Q&A backed by Gemini (returns a clear `503` guidance message if key is unset). |
+| `POST` | `/api/quasar` | Server-side SSE proxy forwarding concise Q&A queries to live **Quasar AI** (`https://quasar-theaichatbot.vercel.app/api/chat`) cleanly without browser CORS blocks. |
+
+---
+
+## Tech Stack
+
+- **Runtime:** Node.js `>=22.0.0` (ES Modules)
+- **Server & Serverless:** Express `^5.3.0`, Vercel Serverless Functions (`api/index.js`)
+- **AI SDK:** `@google/genai` (`^3.12.0`) with graceful offline deterministic fallback
+- **Frontend:** Semantic HTML5, modular CSS3 (custom telemetry dark system + `@media print`), Vanilla JavaScript ES Modules
+- **Testing:** Built-in `node:test` + `node:assert/strict` (`36` unit & integration tests)
+
+---
+
+## Project Structure
+
+```text
+.
+├── api/
+│   └── index.js                  # Vercel serverless Express entry handler
 ├── dataset/
-│   └── raw_skills.csv      # Job roles and required skills data
+│   └── raw_skills.csv            # Indexed role-to-skill matrix (133 roles)
 ├── frontend/
-│   ├── index.html          # Main user interface
-│   └── style.css           # Styling and animations
-├── README.md               # Project documentation
-└── requirements.txt        # Python dependencies
+│   ├── assets/aistudio/          # Static brand logo assets for Vercel output
+│   ├── components/               # UI modules (ApsidalLogo, CareerAtlas, PredictorWizard, ResultsDashboard, QuasarDrawer, etc.)
+│   ├── config/apiConfig.js       # Client endpoint & Quasar live URL config
+│   ├── data/careers.js           # 22 rich curated Career Atlas roles (INR/USD bands, work-style profiles, roadmaps)
+│   ├── services/                 # advisorService, quasarService (SSE), storageService
+│   ├── utils/                    # orbitalMath, atlasFilter, skills, wizardModel, reportModel + unit tests
+│   ├── app.js                    # State orchestrator & DOM event wiring
+│   ├── index.html                # Single-page entry document
+│   └── style.css                 # Aerospace telemetry styling, responsive rules, & print layout
+├── lib/
+│   ├── apiConfig.js              # Server AI & Quasar integration config
+│   ├── predictor.js              # TF-IDF cosine similarity & dual-axis calculator
+│   ├── predictionService.js      # Gemini + Offline Heuristic provider abstraction
+│   └── *.test.js                 # Backend & Vercel routing test suite
+├── public/assets/aistudio/       # Local Express static brand asset mirror
+├── .env.example                  # Environment variable template (PORT, GEMINI_API_KEY)
+├── package.json                  # Scripts (dev, start, build, lint) & Node engine
+├── server.js                     # Express 5 server + Vercel __route path restoration middleware
+└── vercel.json                   # Vercel outputDirectory ("frontend"), dataset bundling, & rewrites
 ```
 
 ---
 
-## 🧠 Future Enhancements
+## Local Development
 
-- **User Authentication**: Allow users to save their profiles and track skill progression over time.
-- **Expanded Dataset**: Integrate with live job board APIs (e.g., LinkedIn, Indeed) for real-time market data.
-- **Skill Gap Analysis**: Provide actionable learning paths and course recommendations for missing skills.
+### 1. Prerequisites
+- **Node.js 22+** (`node -v`)
+
+### 2. Setup & Run
+```bash
+# Install dependencies
+npm install
+
+# Optional: configure server-side Gemini API key
+cp .env.example .env
+# Add your GEMINI_API_KEY in .env (never commit .env)
+
+# Start local Express server on http://localhost:3000
+npm run dev
+```
+
+### 3. Verification & Tests
+```bash
+# Run all 36 unit & Vercel route integration tests
+node --test lib/*.test.js frontend/**/*.test.js
+
+# Syntax check across all server, library, and frontend ES modules
+npm run lint
+npm run build
+```
+
+---
+
+## Deploying to Vercel
+
+`vercel.json` is preconfigured to serve `frontend/` statically, bundle `dataset/**` into `api/index.js`, and rewrite `/api/*` and `/predict` cleanly.
+
+1. Import this repository in the **Vercel Dashboard** (**Add New… → Project**).
+2. Configure **Project Settings**:
+   - **Framework Preset:** `Other`
+   - **Root Directory:** `./`
+   - **Build Command:** `npm run build`
+   - **Output Directory:** `frontend`
+   - **Install Command:** `npm install`
+   - **Node.js Version:** `22.x`
+3. *(Optional)* Add **Environment Variable**:
+   - **Key:** `GEMINI_API_KEY` → **Value:** your Gemini API key *(do not set `PORT` on Vercel)*.
+4. Click **Deploy**. Even without `GEMINI_API_KEY`, the deterministic Offline Scoring Engine, Career Atlas, What-If Simulator, Saved Orbits, and live Quasar AI popup work out of the box.
 
 ---
 
 <div align="center">
-  <p>Built with ❤️ for Career Prediction.</p>
+  <sub>Apsidal · Orbital Career Telemetry · Match percentages and compensation bands are planning estimates only.</sub>
 </div>

@@ -1,0 +1,8 @@
+{
+  "name": "CareerPath AI",
+  "description": "Select your technical skills to predict your optimal career path using TF-IDF and cosine similarity matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
